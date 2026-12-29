@@ -24,7 +24,7 @@
 <div class="wrap">
 {% include azebuche/bar.html %}
 <main>
-<h1 class="title"><span class="n">({{ azb_n }})</span> <span dir="auto">{{ page.title }}</span>{% if page.title_original %} <span class="o" dir="auto">{{ page.title_original }}</span>{% endif %}</h1>
+<h1 class="title"><span dir="auto">{{ page.title }}</span>{% if page.title_original %} <span class="o" dir="auto">{{ page.title_original }}</span>{% endif %}</h1>
 
 <div class="rec">
   <table class="facts">
@@ -62,7 +62,7 @@
 
   <div class="media">
     {%- if azb_img %}
-    <img src="{{ azb_img }}" width="800" height="600" alt="{{ page.image_alt | escape }}">
+    <img src="{{ azb_img }}" width="640" height="480" alt="{{ page.image_alt | escape }}">
     {%- endif %}
     <p>{{ page.description }}</p>
     {%- if page.audio %}
@@ -88,7 +88,6 @@
   {%- endif %}
 </nav>
 </main>
-{% include azebuche/footer.html %}
 </div>
 </body>
 </html>

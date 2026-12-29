@@ -4,28 +4,28 @@
 # and the panel's tag list update on the next build.
 
 intro: >-
-  A sonic archive of olive harvest songs, voices and field recordings
-  from across the Mediterranean.
+  A sonic archive of olive harvest songs, voices and soundscapes
+  from the Mediterranean Region.
 
 about: >-
-  “Olive Harvest Songbook” is a sonic-archival project exploring the connections between the olive harvest season across the Mediterranean. This project explores the songs, flavours and rituals that accompany the tradition of harvesting olives.
+  “Olive Harvest Songbook” is a sonic-archival project exploring the connections between the olive harvest season across the Mediterranean. Initiated by <a href="https://sonomayrit.com" target="_blank">sono mayrit</a>, this project explores the songs, flavours and rituals that accompany the tradition of harvesting olives.
+  <br>
+  <br>
   For centuries, the olive harvest season, a time of communal labor and celebration, has been accompanied by rituals, songs and traditions that reflect the connection between people and the land. As such, the olive tree transcends its botanical identity and serves as a symbol of intergenerational and interregional connectivity, cultural resistance and ecological sustainability.
+  <br>
+  <br>  
   Given its multidimensional values and powerful role within its communities, “Olive Harvest Songbook” aspire to present an immersive, creative and well-rounded perspective on the ways olive trees are so embedded into the social imaginary across the Mediterranean, specially focusing on the songs, soundscapes, rituals, cuisines, political threats and cultural legacy around their harvest season.
 
 
 contribute: >-
-  Do you have a harvest song, a recording, a recipe, or a memory of the harvest?
-  Contribute to the archive.
+  If you want to contribute to the archive, or you have a proposal, please reach out by mail.
 
-license: >-
-  Recordings CC BY-NC-SA 4.0 unless noted on each entry.
+  <br>
 
-tagline: Under the olive tree
+  You can help with transcriptions, translations, recordings, locations, etc.
 
 contact: info@sonomayrit.com
 
-# id: short, lowercase, no spaces (used in addresses and filters)
-# label: what visitors read
 tags:
   - id: song
     label: Song
@@ -33,8 +33,6 @@ tags:
     label: Soundscape
   - id: testimony
     label: Testimony
-  - id: mill
-    label: Mill
   - id: food
     label: Food
 

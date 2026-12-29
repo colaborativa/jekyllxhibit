@@ -43,7 +43,7 @@ way. Don't use the **Sign In with GitHub** button: it isn't set up.
 ### a. Put the sound on archive.org
 
 1. Prepare an **.opus** file of the recording. If you only have a .wav, ask
-   the contact below, or see "For the technical person" at the end of this file.
+   the contact below.
 2. On archive.org, click **Upload** (the arrow at the top).
 3. Drop in the .opus file. You can add the original .wav to the same upload.
 4. Fill in the form:
@@ -111,7 +111,7 @@ testing. Delete it, or switch on Draft, once the first real recording is in.
    the archive as soon as one recording uses it.
 
 Regions work the same way. The same screen also has the introduction, the
-About and Contribute texts, the license note, and the big text at the bottom.
+About and Contribute texts, and the contact email.
 
 Don't rename the **Id** of a tag that's already in use, or the recordings
 using it will lose it. Changing the **Label** is fine.
@@ -156,18 +156,12 @@ looks broken.
   follow the builds on the project's **Actions** tab.
 - `_plugins/azebuche.rb` runs `tools/azebuche/dither.py` before each build
   (it needs Python 3 and Pillow), leaves out entries with `draft: true`, keeps
-  line breaks in recording texts, and writes the index weight into the footer.
+  line breaks in recording texts.
   Dithered PNGs go to `src/azebuche/dithered/`. They aren't committed, and
   every build recreates them.
 - Front matter uses `recorded:`, not `date:`, because Jekyll rejects partial
   dates. The `OHS-009` code is derived from `number`.
-- To make an .opus file and get its length and size:
-  `sh tools/azebuche/encode-audio.sh recording.wav` (needs ffmpeg).
-- Fonts are sonomayrit's Suisse Intl (Light, Medium) and Neureal Mono,
-  cut down to Latin characters as small WOFF2 files in `azebuche/fonts/`
-  (`sh tools/azebuche/subset-fonts.sh` remakes them from `src/Fonts/`).
-  Neureal is a trial version with letters only, so it is used just for the
-  wordmark and the "sonomayrit" brand.
+- No web fonts: pages use the system serif (Times New Roman).
 - Public pages have no JavaScript. Only `azebuche/admin/` loads Sveltia CMS,
   pinned to a version with an integrity hash. To update it, see the comment
   in `azebuche/admin/index.html`.

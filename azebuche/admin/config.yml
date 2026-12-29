@@ -135,8 +135,6 @@ collections:
           - { name: intro, label: Introduction, widget: text }
           - { name: about, label: About, widget: text }
           - { name: contribute, label: Contribute, widget: text }
-          - { name: license, label: License note, widget: text }
-          - { name: tagline, label: Tagline (large text at the bottom) }
           - { name: contact, label: Contact email }
           - name: tags
             label: Tags

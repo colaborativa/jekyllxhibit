@@ -24,7 +24,7 @@
 <div class="wrap">
 {% include azebuche/bar.html %}
 <main>
-<h1>Olive Harvest <span class="nw">Songbook<span class="sprig"></span></span></h1>
+<h1><span class="sprig"></span> Olive Harvest <span class="nw">Songbook</span></h1>
 <p class="intro">{{ d.intro }}</p>
 
 <div class="filters" role="group" aria-label="Filter recordings">
@@ -54,27 +54,22 @@
   {%- endfor %}
 </div>
 
-<div class="head" aria-hidden="true"><span>No.</span> <span>Title</span> <span>Place</span> <span>Tags</span> <span>Date</span> <span class="r">Length</span></div>
 <ol class="index">
 {%- for r in recs %}
 {%- include azebuche/recording-vars.html r=r %}
 <li id="ohs-{{ azb_code }}" data-t="{{ r.region }} {{ azb_country_id }} {{ r.tags | join: ' ' }}">
   <details>
     <summary class="row">
-      <span class="n">({{ azb_n }})</span>
       <span class="t" dir="auto">{{ r.title }}{% if r.title_original %} <span class="o" dir="auto">{{ r.title_original }}</span>{% endif %}</span>
       <span class="p" dir="auto">{{ azb_place }}</span>
-      <span class="tags">{{ azb_tags }}</span>
-      <span class="d">{{ azb_date }}</span>
-      <span class="dur">{{ r.duration }}</span>
     </summary>
     <div class="entry">
       {%- if azb_img %}
-      <img src="{{ azb_img }}" width="480" height="360" alt="" loading="lazy">
+      <img src="{{ azb_img }}" width="640" height="480" alt="" loading="lazy">
       {%- endif %}
       <div class="txt">
         <p>{{ r.description }}</p>
-        <p class="meta">OHS-{{ azb_code }}.{% if azb_region %} {{ azb_region }}.{% endif %}{% if azb_credit != "" %} {{ azb_credit }}.{% endif %}{% if r.audio %} {{ azb_format }}.{% endif %} <a href="{{ r.url }}">Full entry, lyrics and notes</a></p>
+        <p class="meta">OHS-{{ azb_code }}.{% if azb_region %} {{ azb_region }}.{% endif %}{% if azb_credit != "" %} {{ azb_credit }}.{% endif %}{% if r.audio %} {{ azb_format }}.{% endif %}</p>
         {%- if r.audio %}
         <audio controls preload="none" src="{{ r.audio }}"></audio>
         <a class="dl" href="{{ r.audio }}" download>Download ({{ r.size }})</a>
@@ -86,10 +81,9 @@
 {%- endfor %}
 </ol>
 {%- if recs.size == 0 %}
-<p class="none empty">No recordings yet.</p>
+<p class="none">No recordings yet.</p>
 {%- endif %}
 </main>
-{% include azebuche/footer.html weight=true %}
 </div>
 </body>
 </html>

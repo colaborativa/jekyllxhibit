@@ -5,7 +5,7 @@ exclude: [ "src/Images/unprocessed", "src/azebuche/raw", "tools", "azebuche/READ
 # AZEBUCHE archive: one Markdown file per recording in _azebuche/
 collections:
   azebuche:
-    output: true
+    output: false   # no per-recording pages for now (layout azebuche-recording is kept)
     permalink: /azebuche/:name/
 
 defaults:
