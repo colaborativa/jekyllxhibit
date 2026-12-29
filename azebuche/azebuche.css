@@ -22,7 +22,6 @@ p{margin:0 0 1rem;line-height:1.45}
 .bar strong{font-size:15px;font-weight:400}
 h1{margin:clamp(1.5rem,4vw,2.5rem) 0 1rem;font-size:clamp(1.6rem,4vw,2.25rem);line-height:1.15;
   font-weight:700;font-style:italic;text-align:center}
-.nw{white-space:nowrap}
 /* olive branch after the title, drawn in the text colour */
 .sprig{display:inline-block;height:.9em;aspect-ratio:480/340;margin-left:.2em;vertical-align:-.1em;background:currentColor;
   -webkit-mask:url(olive-branch.png) center/contain no-repeat;mask:url(olive-branch.png) center/contain no-repeat}

@@ -24,7 +24,7 @@
 <div class="wrap">
 {% include azebuche/bar.html %}
 <main>
-<h1><span class="sprig"></span> Olive Harvest <span class="nw">Songbook</span></h1>
+<h1>Olive Harvest Songbook <span class="sprig"></span></h1>
 <p class="intro">{{ d.intro }}</p>
 
 <div class="filters" role="group" aria-label="Filter recordings">
@@ -67,7 +67,7 @@
       {%- if azb_img %}
       <img src="{{ azb_img }}" width="640" height="480" alt="" loading="lazy">
       {%- endif %}
-      <div class="txt">
+      <div>
         <p>{{ r.description }}</p>
         <p class="meta">OHS-{{ azb_code }}.{% if azb_region %} {{ azb_region }}.{% endif %}{% if azb_credit != "" %} {{ azb_credit }}.{% endif %}{% if r.audio %} {{ azb_format }}.{% endif %}</p>
         {%- if r.audio %}
